@@ -37,7 +37,7 @@ A sample of 5,350 projects from a total of 15,000 projects on Github. The select
 The collected data include a project description, number of languages, number of commits, number of contributors,  project size, project duration, project type. We still need to pull bugs description and number, however, the other data has been already pulled and stored.
 
 ## Dataset snippet
-
+![dataset snippet](https://ibb.co/nmLpst2)
  
 # Tools
 *	Data manipulation and analysis: Numpy and Pandas for numeric data, NLP using LDA for topic modeling. 
